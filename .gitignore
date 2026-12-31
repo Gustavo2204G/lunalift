@@ -1,0 +1,20 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporales y logs
+*.log
+*.tmp
+*.bak
+*.zip
+*.rar
+
+# Variables de entorno
+.env
